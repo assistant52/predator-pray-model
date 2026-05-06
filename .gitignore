@@ -1,0 +1,9 @@
+Plaintext
+.vs/
+.vscode/
+__pycache__/
+data/runs/
+*.csv
+*.json
+*.db
+*.sqlite
